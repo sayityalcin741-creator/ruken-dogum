@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>İyi ki Doğdun Ruken ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #fff0f5, #ffe4e1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+    color: #ff4d6d;
+}
+
+p {
+    font-size: 18px;
+    padding: 0 20px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.gallery img {
+    width: 250px;
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #ff4d6d;
+    color: white;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉 İyi ki Doğdun Ruken 🎉</h1>
+
+<p>
+Bugün senin günün!  
+Ama aslında benim için her gün biraz sen…  
+Çünkü sen sadece yeğen değil, aynı zamanda en yakın arkadaş, sırdaş ve en güzel anılarımın ortağısın.
+</p>
+
+<p>
+Birlikte güldük, eğlendik, bazen dertleştik…  
+Ama en güzeli hep yan yana olmaktı.
+</p>
+
+<p style="color:#ff4d6d; font-weight:bold;">
+Kalbimin bir köşesi sana saklı daima ❤️
+</p>
+
+<button onclick="showSurprise()">🎁 Sana küçük bir sürprizim var</button>
+
+<div id="surprise" class="hidden">
+    <h2>💋 Sürpriz!</h2>
+    <img src="SURPRISE_FOTO.jpg" width="300">
+</div>
+
+<h2>📸 Bizim Anlarımız</h2>
+
+<div class="gallery">
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+    <img src="foto4.jpg">
+</div>
+
+<p style="margin-top:30px;">
+Hayatın hep kahkaha dolu olsun,  
+iyi ki varsın Ruken 💖
+</p>
+
+</div>
+
+<script>
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
